@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linehaul: coming to iPhone</title>
+<meta name="description" content="Linehaul is a space transport tycoon for iPhone. Take contracts, fly real-time hauls, and build your galactic transport empire. Get one email when it launches.">
+<meta name="theme-color" content="#05060A">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<meta property="og:title" content="Linehaul: coming to iPhone">
+<meta property="og:description" content="Build your galactic transport empire.">
+<meta property="og:image" content="https://crowbotlabs.com/linehaul/poster.jpg">
+<meta property="og:url" content="https://crowbotlabs.com/linehaul/">
+<!-- Meta Pixel: page loads only, so Meta can count and optimize for landing page views.
+     No other events, and none for the video. Pixel 1197206742988506, dataset "Linehaul site", Crowbot Labs LLC portfolio (set 12/3). -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1197206742988506');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1197206742988506&amp;ev=PageView&amp;noscript=1"></noscript>
+<style>
+  /* One column on the ad's own colors. Two things load from elsewhere: the signup form
+     (Microsoft Forms) and the Meta Pixel. The privacy notice names both. */
+  :root {
+    --bg: #05060A;
+    --surface: #10131B;
+    --line: #232837;
+    --ink: #F4F5F7;
+    --ink-soft: #A3A8B3;
+    --haul: #FE883F;
+    --haul-ink: #1A0E05;
+    --link: #FFB27F;
+    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.55 var(--text);
+  }
+  main {
+    max-width: 30rem;
+    margin: 0 auto;
+    padding-block: 2rem 3rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 1.5rem;
+  }
+  .film {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    border-radius: 18px;
+    background: #000;
+  }
+  .hero { display: grid; justify-items: center; text-align: center; gap: 0.6rem; }
+  h1 {
+    margin: 0;
+    font: 600 clamp(2.4rem, 12vw, 3.2rem)/1 var(--text);
+    letter-spacing: 0.3em;
+    margin-right: -0.3em; /* the tracking adds space after the last letter; this re-centers the word */
+  }
+  .rule {
+    width: min(100%, 17rem);
+    height: 2px;
+    background: var(--haul);
+    position: relative;
+  }
+  .rule::before, .rule::after {
+    content: "";
+    position: absolute;
+    top: -2px;
+    width: 6px;
+    height: 6px;
+    background: #FFF4EA;
+    box-shadow: 0 0 6px var(--haul);
+  }
+  .rule::before { left: -3px; }
+  .rule::after { right: -3px; }
+  .lede { margin: 0.2rem 0 0; font-size: 1.3rem; line-height: 1.3; text-wrap: balance; }
+  .soon { margin: 0; color: var(--ink-soft); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 1.25rem;
+    min-width: 0;
+  }
+  h2 { font-size: 1.3rem; line-height: 1.2; margin: 0 0 0.5rem; text-wrap: balance; }
+  p { margin: 0 0 0.75rem; }
+  p:last-child { margin-bottom: 0; }
+  .small { font-size: 0.92rem; color: var(--ink-soft); }
+  .signup iframe {
+    display: block;
+    width: 100%;
+    height: 520px;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    margin: 0.75rem 0;
+  }
+  ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+  li::marker { color: var(--haul); }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--haul); outline-offset: 2px; border-radius: 4px; }
+  footer { text-align: center; color: var(--ink-soft); font-size: 0.92rem; }
+  footer p { margin: 0.2rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<header class="hero">
+  <h1>LINEHAUL</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="lede">Build your galactic transport empire.</p>
+  <p class="soon">Coming to iPhone</p>
+</header>
+
+<section class="card signup" id="notify" aria-labelledby="notify-h">
+  <h2 id="notify-h">Get notified at launch</h2>
+  <p>Leave your email and we'll write once, the day Linehaul comes out. Nothing else, and we never share it.</p>
+  <!-- FORM: Microsoft Forms "Linehaul launch list" (set 12/3). -->
+  <iframe src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=91kLxKKbB02z5vD0p84ZwhsiRUaurqlLkFYVdmeyeVJUMjNVVDlPNkZMN0FHTlJUTFMxS1NHTjdaMi4u&amp;embed=true"
+          title="Email signup for the Linehaul launch" loading="eager" allowfullscreen></iframe>
+  <p class="small">The form is run by Microsoft Forms. <a href="privacy/">How we handle your email</a>.</p>
+</section>
+
+<video class="film" src="linehaul.mp4" poster="poster.jpg" width="1080" height="1350"
+       autoplay muted loop playsinline controls preload="metadata"
+       aria-label="Linehaul trailer: a freighter on its route, pulling back to a fleet across the stars and then the whole galaxy"></video>
+
+<section class="card" aria-labelledby="play-h">
+  <h2 id="play-h">How it plays</h2>
+  <ul>
+    <li><strong>Take contracts.</strong> Pick up freight jobs between planets, moons and stations.</li>
+    <li><strong>Fly the hauls.</strong> Your ships cross real distances in real time, system to system through the gates.</li>
+    <li><strong>Grow the line.</strong> Buy ships, run routes, and spread your network across the galaxy.</li>
+  </ul>
+</section>
+
+<footer>
+  <p><a href="privacy/">Privacy</a> · <a href="mailto:support@crowbotlabs.com">support@crowbotlabs.com</a></p>
+  <p>Linehaul is made by Crowbot Labs LLC. © 2026</p>
+</footer>
+
+</main>
+</body>
+</html>
