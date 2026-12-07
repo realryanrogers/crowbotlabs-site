@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stellarline privacy policy</title>
+<meta name="description" content="How Crowbot Labs handles data in the Stellarline game for iPhone and on its launch list.">
+<meta name="theme-color" content="#05060A">
+<link rel="icon" href="/linehaul/icon-180.png">
+<style>
+  :root {
+    --bg: #05060A;
+    --surface: #10131B;
+    --line: #232837;
+    --ink: #F4F5F7;
+    --ink-soft: #A3A8B3;
+    --link: #FFB27F;
+    --haul: #FE883F;
+    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--text); }
+  main {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding-block: 2rem 3rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  .meta { color: var(--ink-soft); margin: 0 0 1.5rem; }
+  h2 { font-size: 1.3rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.08rem; margin: 1.4rem 0 0.4rem; }
+  p { margin: 0 0 0.75rem; }
+  ul { margin: 0 0 0.75rem; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--haul); outline-offset: 2px; border-radius: 4px; }
+  footer { margin-top: 2rem; color: var(--ink-soft); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Stellarline privacy policy</h1>
+<p class="meta">Effective December 6, 2026. Crowbot Labs LLC ("we"). <a href="mailto:privacy@crowbotlabs.com">privacy@crowbotlabs.com</a></p>
+
+<p>This covers the Stellarline game for iPhone (called Linehaul while it was in development), and its launch list on <a href="/linehaul/">crowbotlabs.com/linehaul</a>.</p>
+
+<h2>The game</h2>
+<p>Stellarline has no accounts and no sign-in, and we run no servers of our own. Your company is saved on your iPhone, and a copy goes to your own iCloud (Apple's key-value storage), so it can come back on a new phone. We can't see either.</p>
+<p>The services the game uses collect the data below, and we see it through their dashboards. We don't sell it.</p>
+
+<h3>Analytics: Unity Analytics</h3>
+<p>Unity Analytics collects your IP address, an ID made for this installation of the game, and an ID Apple gives our apps on your iPhone (the IDFV). It records device details such as model, iOS version, language and region, and when sessions start and end. The game adds events of its own:</p>
+<ul>
+  <li>the steps of the first session;</li>
+  <li>your answer to the notifications question;</li>
+  <li>each time you come back: how long you were away, and how many trips landed meanwhile;</li>
+  <li>each trip: its kind, length, pay and costs, when it starts and lands;</li>
+  <li>Flux earned and spent: what for, how much, and your balance;</li>
+  <li>rewarded ads: whether one played, where, and how many today;</li>
+  <li>purchases: the product, its price, the Flux it gave, and Apple's transaction ID;</li>
+  <li>how smoothly the game runs (frame times).</li>
+</ul>
+<p>We use these to balance the game, fix what's slow, and see whether people come back. Unity keeps Analytics data for 13 months by default.</p>
+
+<h3>Purchases: Apple and Unity In-App Purchasing</h3>
+<p>Apple takes the payment; the game never sees your payment details. Unity In-App Purchasing connects the game to Apple's store. It also sends Unity a record of each purchase: the product and price, Apple's transaction ID, device details, installation and session IDs, the IDFV, the app's version and the install date. Unity handles this for us, and also uses transaction and billing records for its own purposes, such as financial reporting and fraud prevention.</p>
+
+<h3>Rewarded ads: Unity LevelPlay</h3>
+<p>Ads play only when you choose one, to land a trip sooner. They're served by Unity LevelPlay (ironSource) and the ad network it works with. LevelPlay receives a device ID (the IDFV), your IP address, data about the ads you see and tap, and performance data, to choose and measure ads and prevent fraud. If you allow tracking (below), it also receives your iPhone's advertising identifier. ironSource may use this data with data from other companies' apps to choose the ads you see, which Apple calls tracking.</p>
+
+<h3>Tracking, and your choice</h3>
+<p>When you first open Stellarline, your iPhone asks whether Stellarline may track your activity across other companies' apps and websites. If you say no, apps can't use your advertising identifier (Apple says it "will be all zeros"), and the ads are chosen without it. The game plays the same either way. You can change your answer at any time in Settings, Privacy &amp; Security, Tracking.</p>
+<p>When the game is installed from one of our ads, Apple's SKAdNetwork and AdAttributionKit tell us that an install came from that ad, and a number for how far the first days of play went, without identifying you. If it came from an Apple Ads campaign, Apple tells the game which campaign, ad group and keyword, also without identifying you, and the game records that with Unity Analytics.</p>
+
+<h3>Ad measurement: Meta</h3>
+<p>We run ads for the game on Facebook and Instagram. Meta's SDK in the game tells Meta when the game is opened and when a purchase is made (the product and price), with your IP address, device details and the IDFV, so Meta can measure and improve those ads. If you allow tracking, it also receives your advertising identifier, and Meta may link this to other activity it knows about. If you don't, it doesn't receive it. Meta's own policy: <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></p>
+
+<h3>The time check, and notifications</h3>
+<p>So trips can't be sped up by changing the phone's clock, the game asks a public website (apple.com, google.com or cloudflare.com) for the time, and reads only the time from the answer. Like any web request, it reaches them from your IP address; nothing about you or the game is sent. Arrival notifications are scheduled on your iPhone; nothing is sent for them.</p>
+
+<h3>Crash reports</h3>
+<p>The game sends no crash reports of its own. If you've chosen to share analytics with app developers in your iPhone's settings, Apple may send us crash logs, under Apple's privacy policy.</p>
+
+<h3>Children</h3>
+<p>Stellarline isn't made for children, and doesn't ask your age. If you believe a child has played and want their data deleted, write to us, and we'll ask the services to delete it.</p>
+
+<h3>How long it's kept</h3>
+<ul>
+  <li>Unity Analytics: 13 months by default.</li>
+  <li>Unity In-App Purchasing: Unity's service logs for 90 days; purchase records until we or you ask for them to be deleted.</li>
+  <li>Unity LevelPlay: as Unity's privacy policy says, for as long as needed for the purposes it was collected for.</li>
+  <li>On your iPhone and in your iCloud: until you delete the game or its iCloud data.</li>
+</ul>
+
+<h3>Your rights</h3>
+<p>Depending on where you live, you may have the right to see, correct or delete data about you, or to object to its use. Write to <a href="mailto:privacy@crowbotlabs.com">privacy@crowbotlabs.com</a>. The game has no account to look you up by, so a service may not be able to find your data; we'll tell you what we could do. You can also write to Unity at <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>.</p>
+
+<h2>The launch list</h2>
+<p>The signup form on <a href="/linehaul/">crowbotlabs.com/linehaul</a>.</p>
+
+<h3>What we collect</h3>
+<p>The email address you type into the form, which phone you use, and the time you sent it. No name and no account.</p>
+<p>The page also runs the Meta Pixel, which tells Meta that the page loaded, so we can see how many people who tapped our ad actually reached the page. It sends nothing about the form or what you type into it.</p>
+
+<h3>What we use it for</h3>
+<p>One email, when Stellarline comes out on the App Store. We won't sell it, share it, or use it for anything else. If we ever want to write to the list about something else, we'll ask you first.</p>
+
+<h3>Who else handles it</h3>
+<ul>
+  <li><strong>Microsoft Forms</strong> runs the form and stores the answers in our Microsoft 365 account. The form loads from Microsoft when you open the page, under <a href="https://www.microsoft.com/privacy/privacystatement">Microsoft's privacy statement</a>.</li>
+  <li><strong>Our email service</strong> (Microsoft 365) sends the launch email.</li>
+</ul>
+<p>The video and the rest of the page come from our own site, which is hosted on GitHub Pages. GitHub may log visits, such as IP addresses, to keep the service running, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. We don't see those logs.</p>
+<p><strong>Meta</strong> knows you tapped our ad, if you came from Facebook or Instagram, and the Meta Pixel tells it the page loaded. Meta may use that, with what it already knows about you, to measure and deliver ads, under <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>. You can limit it in your Facebook or Instagram ad settings, or with your browser's tracking protection. Your email never goes to Meta.</p>
+
+<h3>How long we keep it</h3>
+<p>Until we've sent the launch email, or until you ask us to delete it, whichever comes first. If the game is cancelled, we delete the list.</p>
+
+<h3>Your choices</h3>
+<p>Write to <a href="mailto:privacy@crowbotlabs.com">privacy@crowbotlabs.com</a> from the address you signed up with, and we'll delete it, or tell you whether we have it. Every email we send will also say how to get off the list.</p>
+
+<h3>Children</h3>
+<p>The list isn't meant for anyone under 13, and we don't knowingly keep their emails. If you think a child signed up, write to us and we'll delete it.</p>
+
+<h2>Changes</h2>
+<p>We'll post any change here with a new date. Before the game adds an ad network or another data service, we'll update this policy.</p>
+
+<h2>The services' own policies</h2>
+<ul>
+  <li>Unity, Game Player and App User Privacy Policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
+  <li>Meta, Privacy Policy: <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></li>
+  <li>Apple, if an app asks to track your activity: <a href="https://support.apple.com/en-us/102420">support.apple.com/en-us/102420</a></li>
+</ul>
+
+<footer>
+  <p>Crowbot Labs LLC. <a href="mailto:privacy@crowbotlabs.com">privacy@crowbotlabs.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
