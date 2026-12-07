@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stellarline: Space Freight, for iPhone</title>
+<meta name="description" content="Stellarline is a galactic transport tycoon for iPhone. Build a freight company across 400 star systems. Help and support for the game.">
+<meta name="theme-color" content="#05060A">
+<link rel="apple-touch-icon" href="/linehaul/icon-180.png">
+<link rel="icon" href="/linehaul/icon-180.png">
+<meta property="og:title" content="Stellarline: Space Freight">
+<meta property="og:description" content="Build a freight company across 400 star systems.">
+<meta property="og:url" content="https://crowbotlabs.com/stellarline/">
+<style>
+  /* The game's home and its App Store support page (decision 308). Nothing loads from
+     elsewhere: no form, no pixel, no video. The waitlist stays on /linehaul/ until the 12/11 read. */
+  :root {
+    --bg: #05060A;
+    --surface: #10131B;
+    --line: #232837;
+    --ink: #F4F5F7;
+    --ink-soft: #A3A8B3;
+    --haul: #FE883F;
+    --link: #FFB27F;
+    --text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.55 var(--text);
+  }
+  main {
+    max-width: 32rem;
+    margin: 0 auto;
+    padding-block: 2.5rem 3rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    display: grid;
+    gap: 1.5rem;
+  }
+  .hero { display: grid; justify-items: center; text-align: center; gap: 0.6rem; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; }
+  h1 {
+    margin: 0;
+    font: 600 clamp(1.9rem, 9vw, 2.6rem)/1 var(--text);
+    letter-spacing: 0.24em;
+    margin-right: -0.24em; /* the tracking adds space after the last letter; this re-centers the word */
+  }
+  .rule {
+    width: min(100%, 17rem);
+    height: 2px;
+    background: var(--haul);
+    position: relative;
+  }
+  .rule::before, .rule::after {
+    content: "";
+    position: absolute;
+    top: -2px;
+    width: 6px;
+    height: 6px;
+    background: #FFF4EA;
+    box-shadow: 0 0 6px var(--haul);
+  }
+  .rule::before { left: -3px; }
+  .rule::after { right: -3px; }
+  .lede { margin: 0.2rem 0 0; font-size: 1.3rem; line-height: 1.3; text-wrap: balance; }
+  .soon { margin: 0; color: var(--ink-soft); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 1.25rem;
+    min-width: 0;
+  }
+  h2 { font-size: 1.3rem; line-height: 1.2; margin: 0 0 0.5rem; text-wrap: balance; }
+  h3 { font-size: 1.05rem; margin: 1.1rem 0 0.3rem; }
+  p { margin: 0 0 0.75rem; }
+  p:last-child { margin-bottom: 0; }
+  .mail { font-size: 1.15rem; font-weight: 600; }
+  ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.4rem; }
+  li::marker { color: var(--haul); }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--haul); outline-offset: 2px; border-radius: 4px; }
+  footer { text-align: center; color: var(--ink-soft); font-size: 0.92rem; }
+  footer p { margin: 0.2rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<header class="hero">
+  <img class="icon" src="/linehaul/icon-180.png" width="96" height="96" alt="">
+  <h1>STELLARLINE</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="lede">Build a freight company across 400 star systems.</p>
+  <p class="soon">Coming to iPhone</p>
+</header>
+
+<section class="card" aria-labelledby="game-h">
+  <h2 id="game-h">The game</h2>
+  <p>Start with one small ship and a load board. Pick the jobs, plan the routes, hire pilots and fit each ship for the work you give it. Your fleet keeps flying in real time while the app is closed, and a notification tells you when a ship lands.</p>
+  <ul>
+    <li>No account and no sign-in.</li>
+    <li>Time away never sets you back.</li>
+    <li>The only ads are the ones you choose to watch for a reward.</li>
+  </ul>
+</section>
+
+<section class="card" id="support" aria-labelledby="support-h">
+  <h2 id="support-h">Support</h2>
+  <p>A question, a bug, or something that isn't right? Write to us:</p>
+  <p class="mail"><a href="mailto:support@crowbotlabs.com">support@crowbotlabs.com</a></p>
+  <p>Tell us your iPhone model, your iOS version and what happened, and we'll write back.</p>
+
+  <h3>A purchase is missing</h3>
+  <p>Tap Restore purchases at the bottom of the game's store. If that doesn't bring it back, write to us with the date you bought it.</p>
+
+  <h3>Refunds</h3>
+  <p>Apple takes the payment, so refunds go through Apple, at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+  <h3>Cancelling VIP</h3>
+  <p>On your iPhone, open Settings, tap your name, then Subscriptions.</p>
+
+  <h3>A new iPhone</h3>
+  <p>Your company saves on your phone and in your iCloud. Sign in to the same Apple Account on the new phone, open the game, and it comes back.</p>
+
+  <h3>Notifications</h3>
+  <p>Turn arrival notifications on or off in Settings, Notifications, Stellarline.</p>
+</section>
+
+<footer>
+  <p><a href="privacy/">Privacy policy</a> · <a href="mailto:support@crowbotlabs.com">support@crowbotlabs.com</a></p>
+  <p>Stellarline is made by Crowbot Labs LLC. © 2026</p>
+</footer>
+
+</main>
+</body>
+</html>
